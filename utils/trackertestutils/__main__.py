@@ -67,12 +67,6 @@ def environment_unset(dbus):
 
     dbus.stop()
 
-    # FIXME: clean up tracker-store, can't use 'tracker daemon ...' for this,
-    #        that kills everything it finds in /proc sadly.
-    if store_pid > 0:
-        log.debug('  Killing Tracker store')
-        os.kill(store_pid, signal.SIGTERM)
-
 
 def environment_set_and_add_path(env, var, prefix, suffix):
     new = os.path.join(prefix, suffix)
