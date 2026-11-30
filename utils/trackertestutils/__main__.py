@@ -45,8 +45,8 @@ from . import helpers
 
 # Script synopsis
 script_about = "localsearch test-sandbox developer tool."
-# Sets a more descriptive program name than __main__, permitting the
-# tracker-miners/run-uninstalled script to override it.
+
+# Sets a more descriptive program name than __main__.
 prog = os.path.basename(getattr(sys, 'orig_argv', ['python'])[0])
 script_name = "localsearch test-sandbox" if prog.startswith("python") else prog
 

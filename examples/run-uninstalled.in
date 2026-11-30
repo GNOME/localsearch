@@ -2,9 +2,7 @@
 #
 # Copyright (C) 2019 Sam Thursfield <sam@afuera.me.uk>
 #
-# This is a tool for running development versions of Tracker the build tree.
-#
-# See README.md in tracker.git for usage information.
+# This is a tool for running example programs from the build tree.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
