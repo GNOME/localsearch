@@ -5,7 +5,8 @@ LocalSearch.
 
 ## Automated testing
 
-You can run the LocalSearch testsuite using the `meson test` command.
+You can run the LocalSearch testsuite from a build directory using the `meson
+test` command.
 
 LocalSearch main GitLab repository runs the tests automatically in CI. The
 `.gitlab-ci.yml` file controls this. Here are the latest tests that were run:
@@ -13,6 +14,62 @@ LocalSearch main GitLab repository runs the tests automatically in CI. The
  * https://gitlab.gnome.org/GNOME/localsearch/pipelines
 
 Most distros also run the test suite as part of their building process.
+
+## Manual testing
+
+LocalSearch is a set of services that run as part of the user session for
+logged-in users, plus a commandline interface. Running a local build of
+LocalSearch requires some setup steps, described here.
+
+### Installation
+
+You must install the local build to run it. The simplest option is to create a
+`_install` directory in the source tree and configure Meson to use that:
+
+    meson configure --prefix=<path to build tree>/_install
+
+You can then install your local build using `ninja install`.
+
+### Environment
+
+As a user service, the LocalSearch indexer expects to be managed by the user
+session bus, to read configuration from the user's DConf database, and store
+read and write data within the user's home directory.
+
+When testing a local build, you should isolate it from the user session, user
+settings and user data. Each of these things is controlled by environment
+variables:
+
+ * `DBUS_SESSION_BUS_ADDRESS` sets the address of the session bus. Use a
+   tool like `dbus-run-session` to start a clean, empty bus. Note that D-Bus
+   can autostart services and the default config will start the ones in /usr.
+ * `DCONF_PROFILE` sets an alternative DConf database to read and write
+   configuration.
+ * `XDG_CONFIG_HOME`, `XDG_CACHE_HOME`, and `XDG_DATA_HOME` set the
+   user config, cache and data directories respectively.
+
+Managing these variables is a chore, so we have a tool to help:
+`localsearch test-sandbox`. This tool sets up an appropriate message bus,
+DConf profile and temporary data directories, then sets up appropriate
+environment variables and runs a child process. By default the child
+process is a shell, but you can run other commands.
+
+Here's a simple example that will show the status of the indexer. The
+`localsearch status` command will start the indexer daemon via D-Bus
+auto-activation, and it will run from your local install prefix.
+Try it!
+
+    ./_install/bin/localsearch test-sandbox -- localsearch status
+
+You can start the indexer manually, which is helpful for enabling detailed
+logging and attaching debugging tools. To do this, run it as a regular
+program in the sandbox. The binary is `libexec/localsearch-3`.
+
+On startup, `test-sandbox` tool prints out all environment variables that it
+sets on startup. You can use this to run multiple commands in parallel in
+the same sandbox -- for example, open a second shell, `export` each of the
+environment variables, and run the `localsearch` CLI tool against an
+indexer process you manually started.
 
 ## Logging
 
