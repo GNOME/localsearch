@@ -398,6 +398,9 @@ def main():
         config_set(sandbox, index_recursive_directories)
         link_to_mime_data()
 
+    summary = sandbox.show()
+    print(summary)
+
     miner_watches = {}
     for miner in (args.wait_for_miner or []):
         watch = MinerStatusWatch(sandbox, miner)

@@ -178,3 +178,19 @@ class TrackerSandbox:
         for schema_name, contents in schema_config_dict.items():
             for key, value in contents.items():
                 dconf_client.write(schema_name, key, value)
+
+    def show(self):
+        """
+        Print the environment variables that define the sandbox.
+        """
+
+        lines = []
+
+        lines.append(f"DBUS_SESSION_BUS_ADDRESS={self.get_session_bus_address()}")
+        if self.system_bus:
+            lines.append(f"DBUS_SYSTEM_BUS_ADDRESS={self.system_bus.get_address()}")
+        lines.append(f"DCONF_PROFILE={self._dconf_profile.get_path()}")
+        for key, value in sorted(self.extra_env.items()):
+            lines.append(f"{key}={value}")
+
+        return "\n".join(lines)
