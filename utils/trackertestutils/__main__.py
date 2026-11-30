@@ -2,10 +2,11 @@
 # Copyright (C) 2012-2013 Martyn Russell <martyn@lanedo.com>
 # Copyright (C) 2012      Sam Thursfield <sam.thursfield@codethink.co.uk>
 # Copyright (C) 2016,2019 Sam Thursfield <sam@afuera.me.uk>
+# Copyright (C) 2026      Sam Thursfield <sam@afuera.me.uk>
 #
-# This is a tool for running development versions of Tracker.
+# This is a tool for running development versions of LocalSearch.
 #
-# See README.md for usage information.
+# See HACKING.md for usage information.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -43,11 +44,11 @@ from .dconf import DConfClient
 from . import helpers
 
 # Script synopsis
-script_about = "Tracker Sandbox developer tool."
+script_about = "localsearch test-sandbox developer tool."
 # Sets a more descriptive program name than __main__, permitting the
 # tracker-miners/run-uninstalled script to override it.
 prog = os.path.basename(getattr(sys, 'orig_argv', ['python'])[0])
-script_name = "tracker-sandbox" if prog.startswith("python") else prog
+script_name = "localsearch test-sandbox" if prog.startswith("python") else prog
 
 default_store_location = '/tmp/tracker-sandbox'
 
@@ -200,44 +201,48 @@ def argument_parser():
             setattr(namespace, self.dest, os.path.abspath(os.path.expanduser(values)))
 
     parser = argparse.ArgumentParser(prog=script_name, description=script_about)
-    parser.add_argument('--dbus-config', metavar='FILE', action=expand_path,
-                        help="use a custom D-Bus config file to locate the "
-                             "Tracker daemons. This can be used to run Tracker "
-                             "from a build tree of tracker-miners.git, by "
-                             "using the generated file ./tests/test-bus.conf")
-    parser.add_argument('-p', '--prefix', metavar='DIR', action=expand_path,
-                        help="run Tracker from the given install prefix. You "
-                             "can run the system version of Tracker by "
-                             "specifying --prefix=/usr")
-    parser.add_argument('--use-session-dirs', action='store_true',
-                        help=f"update the real Tracker index (use with care!)")
-    store_group = parser.add_mutually_exclusive_group()
+
+    group1 = parser.add_argument_group("Program location")
+    group1.add_argument('-p', '--prefix', metavar='DIR', action=expand_path,
+                        help="install prefix where LocalSearch service binaries are located. "
+                             "Affects PATH variable and DBus daemon config.")
+    group1.add_argument('--dbus-config', metavar='FILE', action=expand_path,
+                        help="use custom D-Bus config file to locate LocalSearch service binaries")
+
+    group2 = parser.add_argument_group("Data path")
+    store_group = group2.add_mutually_exclusive_group()
     store_group.add_argument('-s', '--store', metavar='DIR', action=expand_path,
                              default=default_store_location, dest='store_location',
                              help=f"directory to store the index (default={default_store_location})")
     store_group.add_argument('--store-tmpdir', action='store_true',
                              help="create index in a temporary directory and "
                                   "delete it on exit (useful for automated testing)")
-    index_group = parser.add_mutually_exclusive_group()
+    group2.add_argument('--use-session-dirs', action='store_true',
+                        help="update the real LocalSearch index (use with care!)")
+
+    group3 = parser.add_argument_group("Indexer configuration")
+    index_group = group3.add_mutually_exclusive_group()
     index_group.add_argument('--index-recursive-directories', nargs='+',
-                             help="override the default locations Tracker should index")
+                             help="override indexer `index-recursive-directories` setting")
     index_group.add_argument('--index-recursive-tmpdir', action='store_true',
-                             help="create a temporary directory and configure Tracker "
-                                  "to only index that location (useful for automated testing)")
-    parser.add_argument('--wait-for-miner', type=str, action='append',
+                             help="create a temporary directory and set `index-recursive-directories` "
+                                  "to point to it")
+    group3.add_argument('--wait-for-miner', type=str, action='append',
                         help="wait for one or more daemons to start, and "
                              "return to idle for at least 1 second, before "
                              "exiting. Usually used with `tracker index` where "
                              "you should pass --wait-for-miner=Files and "
                              "--wait-for-miner=Extract")
-    parser.add_argument('-d', '--dbus-session-bus', metavar='ADDRESS',
+
+    group4 = parser.add_argument_group("Sandbox configuration")
+    group4.add_argument('-d', '--dbus-session-bus', metavar='ADDRESS',
                         help="use an existing D-Bus session bus. This can be "
                              "used to run commands inside an existing sandbox")
-    parser.add_argument('--debug-dbus', action='store_true',
+    group4.add_argument('--debug-dbus', action='store_true',
                         help="show stdout and stderr messages from every daemon "
                              "running on the sandbox session bus. By default we "
                              "only show messages logged by Tracker daemons.")
-    parser.add_argument('--debug-sandbox', action='store_true',
+    group4.add_argument('--debug-sandbox', action='store_true',
                         help="show debugging info from tracker-sandbox")
     parser.add_argument('command', type=str, nargs='*', help="Command to run inside the shell")
 
