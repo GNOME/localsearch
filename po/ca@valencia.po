@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tracker\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/localsearch/issues/\n"
-"POT-Creation-Date: 2026-08-06 08:15+0000\n"
-"PO-Revision-Date: 2026-08-25 17:25+0000\n"
+"POT-Creation-Date: 2026-09-13 21:41+0000\n"
+"PO-Revision-Date: 2026-12-03 13:13+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.2.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: data/org.freedesktop.Tracker.Extract.gschema.xml:23
 msgid "Max bytes to extract"
@@ -54,9 +54,9 @@ msgid ""
 "wait to get meta-data later."
 msgstr ""
 "Si és «true» (cert), el tracker-extract esperarà que el tracker-miner-fs "
-"acabe la indexació abans d'extreure metadades. Esta opció és útil en entorns "
-"restringits quan és important llistar els fitxers ràpidament i es pot "
-"esperar per obtindre les metadades més tard."
+"acabe el rastreig abans d'extraure metadades. Aquesta opció és útil en "
+"entorns restringits quan és important llistar els fitxers ràpidament i es "
+"pot esperar per a obtindre les metadades més tard."
 
 #: data/org.freedesktop.Tracker.FTS.gschema.xml:24
 msgid "Enable stemmer"
@@ -90,7 +90,7 @@ msgstr "Temps d'espera inicial"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:30
 msgid "Throttle"
-msgstr "Accelerador"
+msgstr "Limitació"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:37
 msgid "Low disk space limit"
@@ -98,7 +98,7 @@ msgstr "Límit d'espai de disc mínim"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:44
 msgid "Crawling interval"
-msgstr "Interval d'indexació"
+msgstr "Interval de rastreig"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:51
 msgid "Removable devices’ data permanence threshold"
@@ -111,7 +111,7 @@ msgstr "Habilita els monitors de seguiment"
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:59
 msgid "Set to false to completely disable any file monitoring"
 msgstr ""
-"Establiu a «false» (fals) per desactivar completament qualsevol tipus de "
+"Establiu a «false» (fals) per a desactivar completament qualsevol tipus de "
 "seguiment de canvis als fitxers"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:64
@@ -122,7 +122,7 @@ msgstr "Indexa els dispositius extraïbles"
 msgid ""
 "Set to true to enable indexing mounted directories for removable devices."
 msgstr ""
-"Establiu a «true» (cert) per activar la indexació de directoris muntats de "
+"Establiu a «true» (cert) per a activar la indexació de directoris muntats de "
 "dispositius extraïbles."
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:70
@@ -175,7 +175,7 @@ msgstr ""
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:116
 msgid "Ignored files"
-msgstr "Fitxers a ignorar"
+msgstr "Fitxers ignorats"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:117
 msgid "List of file patterns to avoid"
@@ -183,15 +183,15 @@ msgstr "Llista de patrons de noms de fitxer que s'han d'ignorar"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:122
 msgid "Ignored directories"
-msgstr "Directoris a ignorar"
+msgstr "Directoris ignorats"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:123
 msgid "List of directories to avoid"
-msgstr "Llista de directores que s'han d'ignorar"
+msgstr "Llista de directoris que s'han d'ignorar"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:128
 msgid "Ignored directories with content"
-msgstr "Directoris amb contingut a ignorar"
+msgstr "Directoris ignorats amb contingut"
 
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:129
 msgid "Avoid any directory containing a file blocklisted here"
@@ -206,11 +206,11 @@ msgstr "Mostra l'ajuda sobre les subordres"
 msgid "Show metadata extractor output"
 msgstr "Mostra l'eixida de l'extractor de metadades"
 
-#: src/cli/main.c:70 src/cli/tracker-index.c:382
+#: src/cli/main.c:70 src/cli/tracker-index.c:392
 msgid "List and change indexed folders"
 msgstr "Mostra i modifica les carpetes indexades"
 
-#: src/cli/main.c:71 src/cli/tracker-info.c:521
+#: src/cli/main.c:71 src/cli/tracker-info.c:523
 msgid "Retrieve information available for files and resources"
 msgstr "Recupera la informació disponible sobre els fitxers i els recursos"
 
@@ -218,41 +218,41 @@ msgstr "Recupera la informació disponible sobre els fitxers i els recursos"
 msgid "Inhibit indexing temporarily"
 msgstr "Inhibeix temporalment la indexació"
 
-#: src/cli/main.c:73 src/cli/tracker-reset.c:202
+#: src/cli/main.c:73 src/cli/tracker-reset.c:203
 msgid "Erase the indexed data"
 msgstr "Suprimeix les dades indexades"
 
-#: src/cli/main.c:74 src/cli/tracker-search.c:403
+#: src/cli/main.c:74 src/cli/main.c:75 src/cli/tracker-search.c:405
 msgid "Search for content"
 msgstr "Cerca continguts"
 
-#: src/cli/main.c:75 src/cli/tracker-status.c:649
+#: src/cli/main.c:76 src/cli/tracker-status.c:649
 msgid "Provide status and statistics on the data indexed"
 msgstr "Proporciona l'estat i estadístiques de les dades indexades"
 
-#: src/cli/main.c:76 src/cli/tracker-tag.c:395
+#: src/cli/main.c:77 src/cli/tracker-tag.c:395
 msgid "Add, remove and list tags"
-msgstr "Afegeix, suprimeix i llista etiquetes"
+msgstr "Afig, suprimeix i llista etiquetes"
 
-#: src/cli/main.c:77
+#: src/cli/main.c:78
 msgid "Sandbox for a testing environment"
 msgstr "Sorral («Sandbox») per a un entorn de proves"
 
-#: src/cli/main.c:122
+#: src/cli/main.c:123
 msgid "Available localsearch commands are:"
 msgstr "Les ordres «localsearch» disponibles són:"
 
-#: src/cli/main.c:141
+#: src/cli/main.c:142
 msgid "See “localsearch help <command>” to read about a specific subcommand."
 msgstr ""
 "Vegeu «localsearch help <ordre>» per llegir sobre una subordre específica."
 
-#: src/cli/main.c:184
+#: src/cli/main.c:185
 #, c-format
 msgid "“%s” is not a localsearch command. See “localsearch --help”"
 msgstr "«%s» no és una ordre «localsearch». Vegeu «localsearch --help»"
 
-#: src/cli/tracker-cli-utils.c:194 src/cli/tracker-status.c:312
+#: src/cli/tracker-cli-utils.c:189 src/cli/tracker-status.c:312
 msgid "Message"
 msgstr "Missatge"
 
@@ -276,22 +276,22 @@ msgstr "FITXER"
 
 #: src/cli/tracker-extract.c:94
 msgid "Could not run tracker-extract: "
-msgstr "No s'ha pogut executar la «tracker-store»:"
+msgstr "No s'ha pogut executar «tracker-extract»: "
 
 #: src/cli/tracker-extract.c:131
 msgid "Extract metadata from a file"
-msgstr "Extreu les metadades d'un fitxer"
+msgstr "Extrau les metadades d'un fitxer"
 
-#: src/cli/tracker-extract.c:138 src/cli/tracker-index.c:387
-#: src/cli/tracker-info.c:528 src/cli/tracker-inhibit.c:113
-#: src/cli/tracker-reset.c:207 src/cli/tracker-search.c:416
+#: src/cli/tracker-extract.c:138 src/cli/tracker-index.c:397
+#: src/cli/tracker-info.c:530 src/cli/tracker-inhibit.c:113
+#: src/cli/tracker-reset.c:208 src/cli/tracker-search.c:418
 #: src/cli/tracker-status.c:654 src/cli/tracker-tag.c:400
 msgid "Unrecognized options"
 msgstr "No s'han reconegut les opcions"
 
 #: src/cli/tracker-index.c:51
 msgid "Adds FILE as an indexed location"
-msgstr "Afegeix FITXER com a ubicació indexada"
+msgstr "Afig FITXER com a ubicació indexada"
 
 #: src/cli/tracker-index.c:54
 msgid "Removes FILE from indexed locations"
@@ -301,47 +301,47 @@ msgstr "Elimina el FITXER de les ubicacions indexades"
 msgid "Makes indexing recursive"
 msgstr "Fa que la indexació siga recursiva"
 
-#: src/cli/tracker-index.c:205
+#: src/cli/tracker-index.c:213
 #, c-format
 msgid "“%s” is not a directory"
 msgstr "«%s» no és un directori"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:281
+#: src/cli/tracker-index.c:291
 msgid "Either --add or --remove must be provided"
 msgstr "S'ha de proporcionar --add o --remove"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:285
+#: src/cli/tracker-index.c:295
 msgid "--add and --remove are mutually exclusive"
 msgstr "--add i --remove són mútuament excloents"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:295
+#: src/cli/tracker-index.c:305
 msgid "--recursive requires --add"
 msgstr "--recursive requereix --add"
 
-#: src/cli/tracker-index.c:353 src/cli/tracker-status.c:311
+#: src/cli/tracker-index.c:363 src/cli/tracker-status.c:311
 msgid "Path"
 msgstr "Camí"
 
-#: src/cli/tracker-index.c:354
+#: src/cli/tracker-index.c:364
 msgid "Recursive"
 msgstr "Recursiu"
 
-#: src/cli/tracker-index.c:396
+#: src/cli/tracker-index.c:406
 msgid "Please specify one or more locations to index."
 msgstr "Especifiqueu una o més ubicacions a indexar."
 
 #: src/cli/tracker-info.c:67
 msgid "Show full namespaces (i.e. don’t use nie:title, use full URLs)"
 msgstr ""
-"Mostra el nom sencer d'espais (per exemple mostra l'URL sencer en comptes de "
-"nie:title)"
+"Mostra els espais de noms complets (p. ex. no utilitzeu nie:title, utilitzeu "
+"URL complets)"
 
 #: src/cli/tracker-info.c:71
 msgid "Show plain text content if available for resources"
-msgstr "Mostra el contingut del text pla si és disponible pels recursos"
+msgstr "Mostra el contingut del text pla si està disponible per als recursos"
 
 #: src/cli/tracker-info.c:78
 msgid "Checks if FILE is eligible for being indexed"
@@ -352,24 +352,24 @@ msgstr "Comprova si el FITXER es pot indexar"
 msgid "Removable device mount point to query"
 msgstr "Punt de muntatge del dispositiu extraïble a consultar"
 
-#: src/cli/tracker-info.c:345 src/cli/tracker-search.c:358
+#: src/cli/tracker-info.c:347 src/cli/tracker-search.c:358
 #: src/cli/tracker-status.c:662
 msgid "Could not connect to LocalSearch"
 msgstr "No s'ha pogut connectar amb el LocalSearch"
 
-#: src/cli/tracker-info.c:393
+#: src/cli/tracker-info.c:395
 msgid "Unable to retrieve data for URI"
-msgstr "No s'ha pogut recuperar les dades per l'URI"
+msgstr "No s'han pogut recuperar les dades de l'URI"
 
-#: src/cli/tracker-info.c:400
+#: src/cli/tracker-info.c:402
 msgid "No metadata available for that URI"
-msgstr "No hi ha metadades disponibles per aquest URI"
+msgstr "No hi ha metadades disponibles per a aquest URI"
 
-#: src/cli/tracker-info.c:410 src/cli/tracker-info.c:487
+#: src/cli/tracker-info.c:412 src/cli/tracker-info.c:489
 msgid "Could not get eligible status: "
 msgstr "No s'ha pogut obtindre l'estat d'elegibilitat: "
 
-#: src/cli/tracker-info.c:439 src/extractor/tracker-main.c:165
+#: src/cli/tracker-info.c:441 src/extractor/tracker-main.c:165
 #, c-format
 msgid "Unsupported serialization format “%s”\n"
 msgstr "Format de serialització no compatible «%s»\n"
@@ -392,7 +392,7 @@ msgstr "Aplicació"
 
 #: src/cli/tracker-inhibit.c:66
 msgid "Reason"
-msgstr "Motiu"
+msgstr "Raó"
 
 #: src/cli/tracker-inhibit.c:136
 msgid "Indexing inhibited through command line"
@@ -430,10 +430,10 @@ msgstr "S'està suprimint…"
 msgid ""
 "The indexed data for this file has been deleted and will be reindexed again."
 msgstr ""
-"Les dades indexades per a aquest fitxer han estat esborrades i re-indexades "
-"de nou."
+"Les dades indexades per a aquest fitxer han estat esborrades i es "
+"reindexaran de nou."
 
-#: src/cli/tracker-reset.c:223
+#: src/cli/tracker-reset.c:224
 msgid "The LocalSearch indexed data is about to be deleted, proceed? [y/N]"
 msgstr ""
 "Les dades indexades del LocalSearch estan a punt de ser esborrades, voleu "
@@ -443,7 +443,7 @@ msgstr ""
 #. * A partial or full match will be considered an affirmative answer,
 #. * it is intentionally lowercase, so please keep it like this.
 #.
-#: src/cli/tracker-reset.c:231
+#: src/cli/tracker-reset.c:232
 msgid "yes"
 msgstr "sí"
 
@@ -471,7 +471,7 @@ msgstr "Artistes"
 
 #: src/cli/tracker-search.c:133
 msgid "Search for files"
-msgstr "Cerca per fitxers"
+msgstr "Cercar els fitxers"
 
 #: src/cli/tracker-search.c:137
 msgid "Search for folders"
@@ -521,7 +521,7 @@ msgstr "Mostra les URN per als resultats"
 msgid "Return all non-existing matches too (i.e. include unmounted volumes)"
 msgstr ""
 "Retorna totes les coincidències no existents (per exemple inclou els volums "
-"que no estiguin muntats)"
+"que no estiguen muntats)"
 
 #: src/cli/tracker-search.c:194
 msgid "Show help options"
@@ -549,7 +549,7 @@ msgid ""
 "added)"
 msgstr ""
 "Fes un seguiment dels canvis a la base de dades en temps real (p. ex. que "
-"s'afegeixin recursos o fitxers)"
+"s'afigen recursos o fitxers)"
 
 #: src/cli/tracker-status.c:86
 msgid "EXPRESSION"
@@ -612,7 +612,7 @@ msgstr "S'està seguint si hi ha actualitzacions a la base de dades"
 
 #: src/cli/tracker-status.c:615
 msgid "Press Ctrl+C to stop"
-msgstr "Premeu Ctrl+C per aturar"
+msgstr "Premeu Ctrl+C per a parar"
 
 #: src/cli/tracker-tag.c:67
 msgid "List all tags"
@@ -626,8 +626,8 @@ msgstr ""
 #: src/cli/tracker-tag.c:75
 msgid "Add a tag (if FILEs are omitted, TAG is not associated with any files)"
 msgstr ""
-"Afegeix una etiqueta (si s'omet «FITXER» no s'associa cap fitxer amb "
-"l'«ETIQUETA»)"
+"Afig una etiqueta (si s'omet «FITXER» no s'associa cap fitxer amb l'«ETIQUETA"
+"»)"
 
 #: src/cli/tracker-tag.c:76 src/cli/tracker-tag.c:80
 msgid "TAG"
@@ -636,7 +636,7 @@ msgstr "ETIQUETA"
 #: src/cli/tracker-tag.c:79
 msgid "Delete a tag (if FILEs are omitted, TAG is removed for all files)"
 msgstr ""
-"Suprimeix una etiqueta (si s'omet «FITXER's» es suprimirà l'«ETIQUETA» de "
+"Suprimeix una etiqueta (si s'omet «FITXERS» se suprimirà l'«ETIQUETA» de "
 "tots els fitxers)"
 
 #: src/cli/tracker-tag.c:83
@@ -653,11 +653,11 @@ msgstr "FITXER…"
 
 #: src/cli/tracker-tag.c:119
 msgid "Could not get files related to tag"
-msgstr "No s'han pogut obtenir els fitxers relacionats amb l'etiqueta"
+msgstr "No s'han pogut obtindre els fitxers relacionats amb l'etiqueta"
 
 #: src/cli/tracker-tag.c:149 src/cli/tracker-tag.c:323
 msgid "Could not get all tags"
-msgstr "No s'han pogut obtenir totes les etiquetes"
+msgstr "No s'han pogut obtindre totes les etiquetes"
 
 #: src/cli/tracker-tag.c:153
 msgid "Tags (shown by name)"
@@ -749,8 +749,8 @@ msgstr[1] " %2.2d hores"
 #, c-format
 msgid " %2.2d minute"
 msgid_plural " %2.2d minutes"
-msgstr[0] "%2.2d minut"
-msgstr[1] "%2.2d minuts"
+msgstr[0] " %2.2d minut"
+msgstr[1] " %2.2d minuts"
 
 #: src/common/tracker-utils.c:144
 #, c-format
@@ -773,7 +773,7 @@ msgstr "— inicia el servidor intermediari de l'índex del Tracker"
 
 #: src/extractor/tracker-main.c:75
 msgid "File to extract metadata for"
-msgstr "Fitxer del qual extreure'n les metadades"
+msgstr "Fitxer del qual extraure'n les metadades"
 
 #: src/extractor/tracker-main.c:79
 msgid "MIME type for file (if not provided, this will be guessed)"
@@ -798,7 +798,8 @@ msgstr "Arrel del sistema de fitxers de les dades extretes"
 #: src/extractor/tracker-main.c:235
 msgid "No metadata or extractor modules found to handle this file"
 msgstr ""
-"No s'han trobat mòduls de metadades o extractors per gestionar este fitxer"
+"No s'han trobat mòduls de metadades o extractors per a gestionar aquest "
+"fitxer"
 
 #: src/extractor/tracker-main.c:243
 msgid "Metadata extraction failed"
@@ -808,7 +809,7 @@ msgstr "Ha fallat l'extractor de metadades"
 #. usage string - Usage: COMMAND [OPTION]... <THIS_MESSAGE>
 #: src/extractor/tracker-main.c:306
 msgid "— Extract file meta data"
-msgstr "— Extreu les metadades del fitxer"
+msgstr "— Extrau les metadades del fitxer"
 
 #: src/extractor/tracker-main.c:320
 msgid "Filename and mime type must be provided together"
@@ -827,7 +828,7 @@ msgstr "Omet l'extracció de metadades del contingut del fitxer"
 #: src/indexer/tracker-application.c:65
 msgid "Checks if FILE is eligible for being mined based on configuration"
 msgstr ""
-"Comprova si, segons la configuració, s'han d'extreure les dades del FITXER"
+"Comprova si, segons la configuració, s'han d'extraure les dades del FITXER"
 
 #: src/indexer/tracker-application.c:69
 msgid "Avoids changes in the filesystem"
@@ -903,7 +904,7 @@ msgstr ""
 
 #: src/writeback/tracker-main.c:61
 msgid "Disable shutting down after 30 seconds of inactivity"
-msgstr "Inhabilita l'aturada després de 30 segons d'inactivitat"
+msgstr "Inhabilita la parada després de 30 segons d'inactivitat"
 
 #. Translators: this message will appear immediately after the
 #. * usage string - Usage: COMMAND <THIS_MESSAGE>
