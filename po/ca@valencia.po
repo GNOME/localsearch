@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: Tracker\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/localsearch/issues/\n"
 "POT-Creation-Date: 2026-09-13 21:41+0000\n"
-"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -54,9 +54,9 @@ msgid ""
 "wait to get meta-data later."
 msgstr ""
 "Si és «true» (cert), el tracker-extract esperarà que el tracker-miner-fs "
-"acabe el rastreig abans d'extraure metadades. Aquesta opció és útil en "
-"entorns restringits quan és important llistar els fitxers ràpidament i es "
-"pot esperar per a obtindre les metadades més tard."
+"acabe el rastreig abans d'extraure metadades. Esta opció és útil en entorns "
+"restringits quan és important llistar els fitxers ràpidament i es pot "
+"esperar per a obtindre les metadades més tard."
 
 #: data/org.freedesktop.Tracker.FTS.gschema.xml:24
 msgid "Enable stemmer"
@@ -74,7 +74,7 @@ msgstr "Habilita l'stemmer"
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:77
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:83
 msgid "This setting is deprecated"
-msgstr "Aquest paràmetre està en desús"
+msgstr "Este paràmetre està en desús"
 
 #: data/org.freedesktop.Tracker.FTS.gschema.xml:30
 msgid "Enable unaccent"
@@ -196,7 +196,7 @@ msgstr "Directoris ignorats amb contingut"
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:129
 msgid "Avoid any directory containing a file blocklisted here"
 msgstr ""
-"Evita qualsevol directori que continga un fitxer d'aquesta llista de blocats"
+"Evita qualsevol directori que continga un fitxer d'esta llista de blocats"
 
 #: src/cli/main.c:68
 msgid "Show help on subcommands"
@@ -363,7 +363,7 @@ msgstr "No s'han pogut recuperar les dades de l'URI"
 
 #: src/cli/tracker-info.c:402
 msgid "No metadata available for that URI"
-msgstr "No hi ha metadades disponibles per a aquest URI"
+msgstr "No hi ha metadades disponibles per a este URI"
 
 #: src/cli/tracker-info.c:412 src/cli/tracker-info.c:489
 msgid "Could not get eligible status: "
@@ -430,8 +430,8 @@ msgstr "S'està suprimint…"
 msgid ""
 "The indexed data for this file has been deleted and will be reindexed again."
 msgstr ""
-"Les dades indexades per a aquest fitxer han estat esborrades i es "
-"reindexaran de nou."
+"Les dades indexades per a este fitxer han estat esborrades i es reindexaran "
+"de nou."
 
 #: src/cli/tracker-reset.c:224
 msgid "The LocalSearch indexed data is about to be deleted, proceed? [y/N]"
@@ -798,8 +798,7 @@ msgstr "Arrel del sistema de fitxers de les dades extretes"
 #: src/extractor/tracker-main.c:235
 msgid "No metadata or extractor modules found to handle this file"
 msgstr ""
-"No s'han trobat mòduls de metadades o extractors per a gestionar aquest "
-"fitxer"
+"No s'han trobat mòduls de metadades o extractors per a gestionar este fitxer"
 
 #: src/extractor/tracker-main.c:243
 msgid "Metadata extraction failed"
