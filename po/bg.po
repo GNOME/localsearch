@@ -243,7 +243,7 @@ msgstr "Наличните команди за „localsearch“ са:"
 #: src/cli/main.c:141
 msgid "See “localsearch help <command>” to read about a specific subcommand."
 msgstr ""
-"За повече информация да определена команда изпълнете „localsearch help "
+"За повече информация за определена команда изпълнете „localsearch help "
 "КОМАНДА“."
 
 #: src/cli/main.c:184
@@ -314,7 +314,7 @@ msgstr "Ползвайте точно една от опциите „--add“ �
 #. TRANSLATORS: These are commandline options
 #: src/cli/tracker-index.c:285
 msgid "--add and --remove are mutually exclusive"
-msgstr "Опциите „--add“ и „--remove“ са несъмвестими"
+msgstr "Опциите „--add“ и „--remove“ са несъвместими"
 
 #. TRANSLATORS: These are commandline options
 #: src/cli/tracker-index.c:295
