@@ -7,10 +7,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: tracker HEAD\n"
+"Project-Id-Version: localsearch main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/localsearch/issues/\n"
-"POT-Creation-Date: 2026-03-15 00:39+0000\n"
-"PO-Revision-Date: 2026-04-29 21:12+0200\n"
+"POT-Creation-Date: 2026-09-13 21:41+0000\n"
+"PO-Revision-Date: 2026-12-26 16:42+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.1.1\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/org.freedesktop.Tracker.Extract.gschema.xml:23
 msgid "Max bytes to extract"
@@ -139,9 +139,9 @@ msgstr "Vykonať počiatočné indexovanie počas behu z batérie"
 msgid "Directories to index recursively"
 msgstr "Adresáre pre rekurzívne indexovanie"
 
+# well-spelled: xdg, dirs, default, documents, defaults, dirs
 #. Translators: Do NOT translate the directories names in capital. Those
 #. are keys used by Tracker.
-# well-spelled: xdg, dirs, default, documents, defaults, dirs
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:91
 msgid ""
 "List of directories to index recursively, Special values include: "
@@ -158,9 +158,9 @@ msgstr ""
 msgid "Directories to index non-recursively"
 msgstr "Adresáre pre nerekurzívne indexovanie"
 
+# well-spelled: xdg, dirs, defaults, default
 #. Translators: Do NOT translate the directories names in capital. Those
 #. are keys used by Tracker.
-# well-spelled: xdg, dirs, defaults, default
 #: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:105
 msgid ""
 "List of directories to index without inspecting subfolders, Special values "
@@ -206,11 +206,11 @@ msgstr "Zobrazí pomocníka pre podpríkazy"
 msgid "Show metadata extractor output"
 msgstr "Zobrazí výstup nástroja na extrahovanie metaúdajov"
 
-#: src/cli/main.c:70 src/cli/tracker-index.c:382
+#: src/cli/main.c:70 src/cli/tracker-index.c:392
 msgid "List and change indexed folders"
 msgstr "Vypíše a zmení indexované priečinky"
 
-#: src/cli/main.c:71 src/cli/tracker-info.c:533
+#: src/cli/main.c:71 src/cli/tracker-info.c:523
 msgid "Retrieve information available for files and resources"
 msgstr "Zobrazí informácie dostupné pre súbory a zdroje"
 
@@ -219,48 +219,47 @@ msgid "Inhibit indexing temporarily"
 msgstr "Dočasne blokovať indexovanie"
 
 # GtkLabel
-#: src/cli/main.c:73 src/cli/tracker-reset.c:202
+#: src/cli/main.c:73 src/cli/tracker-reset.c:203
 msgid "Erase the indexed data"
 msgstr "Vymaže indexované údaje"
 
 # cmd desc
-#: src/cli/main.c:74 src/cli/tracker-search.c:415
+#: src/cli/main.c:74 src/cli/main.c:75 src/cli/tracker-search.c:405
 msgid "Search for content"
 msgstr "Hľadá obsah"
 
 # tooltip
-#: src/cli/main.c:75 src/cli/tracker-status.c:727
+#: src/cli/main.c:76 src/cli/tracker-status.c:649
 msgid "Provide status and statistics on the data indexed"
 msgstr "Poskytuje stav a štatistiky o indexovaných údajoch"
 
-#: src/cli/main.c:76 src/cli/tracker-tag.c:411
+#: src/cli/main.c:77 src/cli/tracker-tag.c:395
 msgid "Add, remove and list tags"
 msgstr "Pridá, odstráni a vypíše zoznam značiek"
 
-#: src/cli/main.c:77
 # well-spelled: Sandbox
+#: src/cli/main.c:78
 msgid "Sandbox for a testing environment"
 msgstr "Sandbox pre testovacie prostredie"
 
-#: src/cli/main.c:122
 # well-spelled: localsearch
+#: src/cli/main.c:123
 msgid "Available localsearch commands are:"
 msgstr "Dostupné príkazy programu localsearch:"
 
-#: src/cli/main.c:141
 # well-spelled: localsearch, help
+#: src/cli/main.c:142
 msgid "See “localsearch help <command>” to read about a specific subcommand."
 msgstr ""
 "Informácie k danému príkazu môžete získať pomocou „localsearch help <príkaz>“"
 
 # well-spelled: localsearch, help
-#: src/cli/main.c:184
+#: src/cli/main.c:185
 #, c-format
-#| msgid "”%s” is not a localsearch command. See “localsearch --help”"
 msgid "“%s” is not a localsearch command. See “localsearch --help”"
 msgstr "„%s“ nie je príkazom programu localsearch. Viď „localsearch --help“"
 
-#: src/cli/tracker-cli-utils.c:179 src/cli/tracker-status.c:376
+#: src/cli/tracker-cli-utils.c:189 src/cli/tracker-status.c:312
 msgid "Message"
 msgstr "Správa"
 
@@ -280,7 +279,7 @@ msgstr "FORMÁT"
 #: src/cli/tracker-index.c:60 src/cli/tracker-index.c:61
 #: src/cli/tracker-info.c:84 src/cli/tracker-info.c:85
 #: src/cli/tracker-reset.c:52 src/extractor/tracker-main.c:76
-#: src/extractor/tracker-main.c:91 src/indexer/tracker-application.c:62
+#: src/extractor/tracker-main.c:91 src/indexer/tracker-application.c:66
 msgid "FILE"
 msgstr "SÚBOR"
 
@@ -293,10 +292,10 @@ msgstr "Nepodarilo sa spustiť funkciu tracker-extract: "
 msgid "Extract metadata from a file"
 msgstr "Extrahuje metaúdaje zo súboru"
 
-#: src/cli/tracker-extract.c:138 src/cli/tracker-index.c:387
-#: src/cli/tracker-info.c:540 src/cli/tracker-inhibit.c:113
-#: src/cli/tracker-reset.c:207 src/cli/tracker-search.c:428
-#: src/cli/tracker-status.c:732 src/cli/tracker-tag.c:416
+#: src/cli/tracker-extract.c:138 src/cli/tracker-index.c:397
+#: src/cli/tracker-info.c:530 src/cli/tracker-inhibit.c:113
+#: src/cli/tracker-reset.c:208 src/cli/tracker-search.c:418
+#: src/cli/tracker-status.c:654 src/cli/tracker-tag.c:400
 msgid "Unrecognized options"
 msgstr "Nerozpoznané voľby"
 
@@ -312,35 +311,35 @@ msgstr "Odstráni SÚBOR z indexovaných umiestnení"
 msgid "Makes indexing recursive"
 msgstr "Zmení indexovanie na rekurzívne"
 
-#: src/cli/tracker-index.c:205
+#: src/cli/tracker-index.c:213
 #, c-format
 msgid "“%s” is not a directory"
 msgstr "„%s“ nie je adresárom"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:281
+#: src/cli/tracker-index.c:291
 msgid "Either --add or --remove must be provided"
 msgstr "Musí byť zadaná voľba buď --add alebo --remove"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:285
+#: src/cli/tracker-index.c:295
 msgid "--add and --remove are mutually exclusive"
 msgstr "Voľby --add a --remove sa navzájom vylučujú"
 
 #. TRANSLATORS: These are commandline options
-#: src/cli/tracker-index.c:295
+#: src/cli/tracker-index.c:305
 msgid "--recursive requires --add"
 msgstr "Parameter --recursive vyžaduje voľbu --add"
 
-#: src/cli/tracker-index.c:353 src/cli/tracker-status.c:375
+#: src/cli/tracker-index.c:363 src/cli/tracker-status.c:311
 msgid "Path"
 msgstr "Cesta"
 
-#: src/cli/tracker-index.c:354
+#: src/cli/tracker-index.c:364
 msgid "Recursive"
 msgstr "Rekurzívne"
 
-#: src/cli/tracker-index.c:396
+#: src/cli/tracker-index.c:406
 msgid "Please specify one or more locations to index."
 msgstr "Prosím, určte jednu alebo viacero umiestnení na indexovanie."
 
@@ -361,30 +360,30 @@ msgstr "Zobrazí obsah v podobe bežného textu ak je pre zdroje dostupný"
 msgid "Checks if FILE is eligible for being indexed"
 msgstr "Skontroluje, či je SÚBOR určený na indexovanie"
 
-#: src/cli/tracker-info.c:81 src/cli/tracker-search.c:189
+#: src/cli/tracker-info.c:81 src/cli/tracker-search.c:190
 #: src/cli/tracker-status.c:80
 msgid "Removable device mount point to query"
 msgstr "Bod pripojenia vymeniteľného zariadenia na dopytovanie"
 
 # well-spelled: LocalSearch
-#: src/cli/tracker-info.c:357 src/cli/tracker-search.c:370
-#: src/cli/tracker-status.c:158 src/cli/tracker-status.c:276
+#: src/cli/tracker-info.c:347 src/cli/tracker-search.c:358
+#: src/cli/tracker-status.c:662
 msgid "Could not connect to LocalSearch"
 msgstr "Nepodarilo sa pripojiť k LocalSearch"
 
-#: src/cli/tracker-info.c:405
+#: src/cli/tracker-info.c:395
 msgid "Unable to retrieve data for URI"
 msgstr "Nepodarilo sa získať údaje pre URI"
 
-#: src/cli/tracker-info.c:412
+#: src/cli/tracker-info.c:402
 msgid "No metadata available for that URI"
 msgstr "Nie sú dostupné žiadne metaúdaje pre taký URI"
 
-#: src/cli/tracker-info.c:422 src/cli/tracker-info.c:499
+#: src/cli/tracker-info.c:412 src/cli/tracker-info.c:489
 msgid "Could not get eligible status: "
 msgstr "Nepodarilo sa získať určený stav: "
 
-#: src/cli/tracker-info.c:451 src/extractor/tracker-main.c:189
+#: src/cli/tracker-info.c:441 src/extractor/tracker-main.c:165
 #, c-format
 msgid "Unsupported serialization format “%s”\n"
 msgstr "Nepodporovaný formát serializácie „%s“\n"
@@ -448,7 +447,7 @@ msgstr ""
 "Indexované údaje pre tento súbor boli odstránené a budú znovu indexované."
 
 # well-spelled: LocalSearch
-#: src/cli/tracker-reset.c:223
+#: src/cli/tracker-reset.c:224
 msgid "The LocalSearch indexed data is about to be deleted, proceed? [y/N]"
 msgstr ""
 "Indexované údaje programu LocalSearch budú odstránené, pokračovať? [a/N]"
@@ -457,108 +456,108 @@ msgstr ""
 #. * A partial or full match will be considered an affirmative answer,
 #. * it is intentionally lowercase, so please keep it like this.
 #.
-#: src/cli/tracker-reset.c:231
+#: src/cli/tracker-reset.c:232
 msgid "yes"
 msgstr "áno"
 
-#: src/cli/tracker-search.c:115
+#: src/cli/tracker-search.c:116
 msgid "Results"
 msgstr "Výsledky"
 
 # GtkLabel
-#: src/cli/tracker-search.c:116 src/cli/tracker-search.c:117
-#: src/cli/tracker-search.c:119 src/cli/tracker-search.c:122
-#: src/cli/tracker-search.c:123 src/cli/tracker-search.c:124
+#: src/cli/tracker-search.c:117 src/cli/tracker-search.c:118
+#: src/cli/tracker-search.c:120 src/cli/tracker-search.c:123
+#: src/cli/tracker-search.c:124 src/cli/tracker-search.c:125
 msgid "Files"
 msgstr "Súbory"
 
-#: src/cli/tracker-search.c:118
+#: src/cli/tracker-search.c:119
 msgid "Folders"
 msgstr "Priečinky"
 
-#: src/cli/tracker-search.c:120
+#: src/cli/tracker-search.c:121
 msgid "Albums"
 msgstr "Albumy"
 
-#: src/cli/tracker-search.c:121
+#: src/cli/tracker-search.c:122
 msgid "Artists"
 msgstr "Umelci"
 
 # cmd desc
-#: src/cli/tracker-search.c:132
+#: src/cli/tracker-search.c:133
 msgid "Search for files"
 msgstr "Hľadá súbory"
 
 # cmd desc
-#: src/cli/tracker-search.c:136
+#: src/cli/tracker-search.c:137
 msgid "Search for folders"
 msgstr "Hľadá priečinky"
 
 # cmd desc
-#: src/cli/tracker-search.c:140
+#: src/cli/tracker-search.c:141
 msgid "Search for audio files"
 msgstr "Hľadá zvukové súbory"
 
 # cmd desc
-#: src/cli/tracker-search.c:144
+#: src/cli/tracker-search.c:145
 msgid "Search for music albums"
 msgstr "Hľadá hudobné albumy"
 
 # cmd desc
-#: src/cli/tracker-search.c:148
+#: src/cli/tracker-search.c:149
 msgid "Search for music artists"
 msgstr "Hľadá hudobných interpretov"
 
 # cmd desc
-#: src/cli/tracker-search.c:152
+#: src/cli/tracker-search.c:153
 msgid "Search for image files"
 msgstr "Hľadá súbory obrázkov"
 
 # cmd desc
-#: src/cli/tracker-search.c:156
+#: src/cli/tracker-search.c:157
 msgid "Search for video files"
 msgstr "Hľadá súbory videa"
 
 # cmd desc
-#: src/cli/tracker-search.c:160
+#: src/cli/tracker-search.c:161
 msgid "Search for document files"
 msgstr "Hľadá súbory dokumentov"
 
 # cmd desc
-#: src/cli/tracker-search.c:164
+#: src/cli/tracker-search.c:165
 msgid "Search for software files"
 msgstr "Hľadá softvérové súbory"
 
 # cmd desc
-#: src/cli/tracker-search.c:173 src/cli/tracker-tag.c:87
+#: src/cli/tracker-search.c:174 src/cli/tracker-tag.c:87
 msgid "Limit the number of results shown"
 msgstr "Obmedzí počet zobrazených výsledkov"
 
 # cmd desc
-#: src/cli/tracker-search.c:177 src/cli/tracker-tag.c:91
+#: src/cli/tracker-search.c:178 src/cli/tracker-tag.c:91
 msgid "Offset the results"
 msgstr "Posunie výsledky"
 
-#: src/cli/tracker-search.c:181
+#: src/cli/tracker-search.c:182
 msgid "Show URNs for results"
 msgstr "Zobrazí URN výsledkov"
 
 # cmd desc
-#: src/cli/tracker-search.c:185
+#: src/cli/tracker-search.c:186
 msgid "Return all non-existing matches too (i.e. include unmounted volumes)"
 msgstr "Vráti aj všetky neexistujúce zhody (t.j. zahrnie aj odpojené zväzky)"
 
 # group option desc
-#: src/cli/tracker-search.c:193
+#: src/cli/tracker-search.c:194
 msgid "Show help options"
 msgstr "Zobrazí voľby pomocníka"
 
 # PM: nie som si istý či je toto popis voľby alebo nie
-#: src/cli/tracker-search.c:200 src/cli/tracker-status.c:85
+#: src/cli/tracker-search.c:201 src/cli/tracker-status.c:85
 msgid "search terms"
 msgstr "hľadané pojmy"
 
-#: src/cli/tracker-search.c:201
+#: src/cli/tracker-search.c:202
 msgid "TERMS"
 msgstr "POJMY"
 
@@ -587,17 +586,17 @@ msgid "EXPRESSION"
 msgstr "VÝRAZ"
 
 # well-spelled: LocalSearch
-#: src/cli/tracker-status.c:172 src/cli/tracker-status.c:295
-#: src/cli/tracker-status.c:317
+#: src/cli/tracker-status.c:138 src/cli/tracker-status.c:231
+#: src/cli/tracker-status.c:253
 msgid "Could not get LocalSearch statistics"
 msgstr "Nepodarilo sa získať štatistiky LocalSearch"
 
-#: src/cli/tracker-status.c:434
+#: src/cli/tracker-status.c:365
 #, c-format
 msgid "Currently indexed"
 msgstr "Aktuálne indexované"
 
-#: src/cli/tracker-status.c:437 src/cli/tracker-tag.c:179
+#: src/cli/tracker-status.c:368 src/cli/tracker-tag.c:177
 #, c-format
 msgid "%d file"
 msgid_plural "%d files"
@@ -605,7 +604,7 @@ msgstr[0] "%d súborov"
 msgstr[1] "%d súbor"
 msgstr[2] "%d súbory"
 
-#: src/cli/tracker-status.c:443
+#: src/cli/tracker-status.c:374
 #, c-format
 msgid "%d folder"
 msgid_plural "%d folders"
@@ -613,23 +612,23 @@ msgstr[0] "%d priečinkov"
 msgstr[1] "%d priečinok"
 msgstr[2] "%d priečinky"
 
-#: src/cli/tracker-status.c:457
+#: src/cli/tracker-status.c:388
 msgid "Remaining space on database partition"
 msgstr "Zostávajúce miesto na oddieli s databázou"
 
-#: src/cli/tracker-status.c:467 src/cli/tracker-status.c:619
+#: src/cli/tracker-status.c:398 src/cli/tracker-status.c:550
 msgid "Indexer is paused"
 msgstr "Indexovač je pozastavený"
 
-#: src/cli/tracker-status.c:468
+#: src/cli/tracker-status.c:399
 msgid "Data is still being indexed"
 msgstr "Prebieha indexovanie údajov"
 
-#: src/cli/tracker-status.c:470
+#: src/cli/tracker-status.c:401
 msgid "Indexer is idle"
 msgstr "Indexovač je nečinný"
 
-#: src/cli/tracker-status.c:477
+#: src/cli/tracker-status.c:408
 #, c-format
 msgid "%d recorded failure"
 msgid_plural "%d recorded failures"
@@ -637,20 +636,16 @@ msgstr[0] "%d zaznamenaných zlyhaní"
 msgstr[1] "%d zaznamenané zlyhanie"
 msgstr[2] "%d zaznamenané zlyhania"
 
-#: src/cli/tracker-status.c:507
+#: src/cli/tracker-status.c:438
 msgid "No reports found"
 msgstr "Nenašli sa žiadne hlásenia"
 
-#: src/cli/tracker-status.c:684
-msgid "Could not get SPARQL connection"
-msgstr "Nepodarilo sa nadviazať pripojenie k SPARQL"
-
-#: src/cli/tracker-status.c:693
+#: src/cli/tracker-status.c:614
 msgid "Now listening to database updates"
 msgstr "Teraz sa sledujú aktualizácie databázy"
 
 # well-spelled: LocalSearch, Ctrl
-#: src/cli/tracker-status.c:694
+#: src/cli/tracker-status.c:615
 msgid "Press Ctrl+C to stop"
 msgstr "Stlačením Ctrl+C zastavíte činnosť"
 
@@ -700,53 +695,53 @@ msgstr "SÚBOR…"
 msgid "Could not get files related to tag"
 msgstr "Nepodarilo sa získať súbory súvisiace so značkou"
 
-#: src/cli/tracker-tag.c:150 src/cli/tracker-tag.c:334
+#: src/cli/tracker-tag.c:149 src/cli/tracker-tag.c:323
 msgid "Could not get all tags"
 msgstr "Nepodarilo sa získať všetky značky"
 
-#: src/cli/tracker-tag.c:155
+#: src/cli/tracker-tag.c:153
 msgid "Tags (shown by name)"
 msgstr "Značky (zobrazené podľa názvu)"
 
-#: src/cli/tracker-tag.c:216
+#: src/cli/tracker-tag.c:213
 msgid "Could not add tag"
 msgstr "Nepodarilo sa pridať značku"
 
-#: src/cli/tracker-tag.c:221
+#: src/cli/tracker-tag.c:217
 msgid "Tag was added successfully"
 msgstr "Značka bola úspešne pridaná"
 
-#: src/cli/tracker-tag.c:247
+#: src/cli/tracker-tag.c:242
 msgid "Could not add tag to files"
 msgstr "Nepodarilo sa pridať značku k súborom"
 
-#: src/cli/tracker-tag.c:252
+#: src/cli/tracker-tag.c:246
 msgid "Tagged"
 msgstr "Označené"
 
-#: src/cli/tracker-tag.c:277 src/cli/tracker-tag.c:305
+#: src/cli/tracker-tag.c:270 src/cli/tracker-tag.c:296
 msgid "Could not remove tag"
 msgstr "Nepodarilo sa odstrániť značku"
 
-#: src/cli/tracker-tag.c:282 src/cli/tracker-tag.c:310
+#: src/cli/tracker-tag.c:274 src/cli/tracker-tag.c:300
 msgid "Tag was removed successfully"
 msgstr "Značka bola úspešne odstránená"
 
 # well-spelled: LocalSearch
-#: src/cli/tracker-tag.c:357
+#: src/cli/tracker-tag.c:345
 msgid "Could not establish a connection to LocalSearch"
 msgstr "Nepodarilo sa nadviazať pripojenie k LocalSearch"
 
-#: src/cli/tracker-tag.c:421
+#: src/cli/tracker-tag.c:405
 msgid "The --list option is required for --show-files"
 msgstr "Pre --show-files sa vyžaduje voľba --list"
 
 # well-spelled: add, delete
-#: src/cli/tracker-tag.c:423
+#: src/cli/tracker-tag.c:407
 msgid "Add and delete actions can not be used together"
 msgstr "Akcie add (pridať) a delete (odstrániť) nemôžu byť použité súčasne"
 
-#: src/cli/tracker-tag.c:425
+#: src/cli/tracker-tag.c:409
 msgid "The --description option can only be used with --add"
 msgstr "Voľbu --description je možné použiť iba spolu s voľbou --add"
 
@@ -812,15 +807,15 @@ msgstr[1] " %2.2d sekunda"
 msgstr[2] " %2.2d sekundy"
 
 # cmd desc
-#: src/control/tracker-main.c:61 src/extractor/tracker-main.c:94
-#: src/indexer/tracker-application.c:69 src/writeback/tracker-main.c:50
+#: src/control/tracker-main.c:56 src/extractor/tracker-main.c:94
+#: src/indexer/tracker-application.c:73 src/writeback/tracker-main.c:50
 msgid "Displays version information"
 msgstr "Zobrazí informácie o verzii"
 
 #. Translators: this messagge will apper immediately after the
 #. * usage string - Usage: COMMAND <THIS_MESSAGE>
 #.
-#: src/control/tracker-main.c:136 src/indexer/tracker-endpoint-helper.c:77
+#: src/control/tracker-main.c:116 src/indexer/tracker-endpoint-helper.c:77
 msgid "— start the tracker index proxy"
 msgstr "— spustí proxy indexovač sledovača"
 
@@ -851,23 +846,23 @@ msgstr "FD"
 msgid "Filesystem root of the extracted data"
 msgstr "Koreňový adresár súborového systému extrahovaných údajov"
 
-#: src/extractor/tracker-main.c:262
+#: src/extractor/tracker-main.c:235
 msgid "No metadata or extractor modules found to handle this file"
 msgstr ""
 "Nenašli sa žiadne moduly pre metaúdaje alebo nástroj na extrahovanie, ktoré "
 "by dokázali spracovať tento súbor"
 
-#: src/extractor/tracker-main.c:270
+#: src/extractor/tracker-main.c:243
 msgid "Metadata extraction failed"
 msgstr "Zlyhalo extrahovanie metaúdajov"
 
 #. Translators: this message will appear immediately after the
 #. usage string - Usage: COMMAND [OPTION]... <THIS_MESSAGE>
-#: src/extractor/tracker-main.c:333
+#: src/extractor/tracker-main.c:306
 msgid "— Extract file meta data"
 msgstr "— Extrahuje metaúdaje súboru"
 
-#: src/extractor/tracker-main.c:347
+#: src/extractor/tracker-main.c:320
 msgid "Filename and mime type must be provided together"
 msgstr "Názov súboru a typ MIME musia byť poskytnuté súčasne"
 
@@ -878,35 +873,39 @@ msgstr ""
 "Pobeží pokým nebudú všetky nastavené umiestnenia indexované, a potom skončí"
 
 #: src/indexer/tracker-application.c:61
+msgid "Skips metadata extraction from file content"
+msgstr "Vynechá extrahovanie metaúdajov z obsahu súboru"
+
+#: src/indexer/tracker-application.c:65
 msgid "Checks if FILE is eligible for being mined based on configuration"
 msgstr "Skontroluje, či je SÚBOR podľa konfigurácie určený na dolovanie"
 
-#: src/indexer/tracker-application.c:65
+#: src/indexer/tracker-application.c:69
 msgid "Avoids changes in the filesystem"
 msgstr "Zabráni zmenám v súborovom systéme"
 
-#: src/indexer/tracker-application.c:1268
+#: src/indexer/tracker-application.c:1283
 #, c-format
 msgid "Data object “%s” currently exists"
 msgstr "Údajový objekt „%s“ momentálne existuje"
 
-#: src/indexer/tracker-application.c:1269
+#: src/indexer/tracker-application.c:1284
 #, c-format
 msgid "Data object “%s” currently does not exist"
 msgstr "Údajový objekt „%s“ momentálne neexistuje"
 
-#: src/indexer/tracker-application.c:1295
+#: src/indexer/tracker-application.c:1310
 #, c-format
 msgid "Parent directory “%s” is NOT eligible to be indexed (based on filters)"
 msgstr ""
 "Nadradený adresár „%s“ NIE JE určený na indexovanie (na základe filtrov)"
 
-#: src/indexer/tracker-application.c:1301
+#: src/indexer/tracker-application.c:1315
 #, c-format
 msgid "Parent directory “%s” is NOT eligible to be indexed (hidden file)"
 msgstr "Nadradený adresár „%s“ NIE JE určený na indexovanie (skrytý súbor)"
 
-#: src/indexer/tracker-application.c:1307
+#: src/indexer/tracker-application.c:1321
 #, c-format
 msgid ""
 "Parent directory “%s” is NOT eligible to be indexed (based on content "
@@ -915,27 +914,27 @@ msgstr ""
 "Nadradený adresár „%s“ NIE JE určený na indexovanie (na základe filtrov "
 "obsahu)"
 
-#: src/indexer/tracker-application.c:1322
+#: src/indexer/tracker-application.c:1336
 msgid "Directory is NOT eligible to be indexed (based on filters)"
 msgstr "Adresár NIE JE určený na indexovanie (na základe filtrov)"
 
-#: src/indexer/tracker-application.c:1326
+#: src/indexer/tracker-application.c:1340
 msgid "File is NOT eligible to be indexed (based on filters)"
 msgstr "Súbor NIE JE určený na indexovanie (na základe filtrov)"
 
-#: src/indexer/tracker-application.c:1329
+#: src/indexer/tracker-application.c:1342
 msgid "File is NOT eligible to be indexed (hidden file)"
 msgstr "Súbor NIE JE určený na indexovanie (skrytý súbor)"
 
-#: src/indexer/tracker-application.c:1331
+#: src/indexer/tracker-application.c:1344
 msgid "File is NOT eligible to be indexed (not an indexed folder)"
 msgstr "Súbor NIE JE určený na indexovanie (nie je v indexovanom priečinku)"
 
-#: src/indexer/tracker-application.c:1339
+#: src/indexer/tracker-application.c:1352
 msgid "Directory is eligible to be indexed"
 msgstr "Adresár je určený na indexovanie"
 
-#: src/indexer/tracker-application.c:1340
+#: src/indexer/tracker-application.c:1353
 msgid "File is eligible to be indexed"
 msgstr "Súbor je určený na indexovanie"
 
@@ -966,6 +965,9 @@ msgstr "Zakáže vypnutie po 30 sekundách nečinnosti"
 #: src/writeback/tracker-main.c:93
 msgid "— start the tracker writeback service"
 msgstr "— spustí službu spätného zápisu sledovača"
+
+#~ msgid "Could not get SPARQL connection"
+#~ msgstr "Nepodarilo sa nadviazať pripojenie k SPARQL"
 
 #~ msgid ""
 #~ "Simplify the words to their root to provide more results. E.g. “shelves” "
