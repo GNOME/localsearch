@@ -1,0 +1,814 @@
+# Azerbaijani translation for LocalSearch.
+# Copyright (C) 2026 LocalSearch's COPYRIGHT HOLDER
+# This file is distributed under the same license as the LocalSearch package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LocalSearch localsearch-3.11\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/localsearch/issues/\n"
+"POT-Creation-Date: 2026-05-08 16:18+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:23
+msgid "Max bytes to extract"
+msgstr "Çıxarılacaq maksimum bayt sayı"
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:24
+msgid "Maximum number of UTF-8 bytes to extract."
+msgstr "Çıxarılacaq UTF-8 baytlarının maksimum sayı."
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:30
+msgid "Text file allowlist"
+msgstr "İcazəli mətn faylları siyahısı"
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:31
+msgid "Filename patterns for plain text documents that should be indexed"
+msgstr "İndekslənməli olan sadə mətn sənədlərinin fayl adı şablonları"
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:37
+msgid "Wait for FS miner to be done before extracting"
+msgstr "Çıxarmadan əvvəl fayl sistemi yığıcısının bitməsini gözlə"
+
+#: data/org.freedesktop.Tracker.Extract.gschema.xml:38
+msgid "When true, tracker-extract will wait for tracker-miner-fs to be done crawling before extracting meta-data. This option is useful on constrained environment where it is important to list files as fast as possible and can wait to get meta-data later."
+msgstr "Doğru olduqda, tracker-extract metaməlumatları çıxarmazdan əvvəl tracker-miner-fs-in taramanı bitirməsini gözləyəcək. Bu seçim faylları mümkün qədər tez sadalamağın vacib olduğu, metaməlumatların isə gözləyə biləcəyi məhdud mühitlərdə faydalıdır."
+
+#: data/org.freedesktop.Tracker.FTS.gschema.xml:24
+msgid "Enable stemmer"
+msgstr "Söz kökünə ayırmanı aktivləşdir"
+
+#: data/org.freedesktop.Tracker.FTS.gschema.xml:25 data/org.freedesktop.Tracker.FTS.gschema.xml:31 data/org.freedesktop.Tracker.FTS.gschema.xml:37 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:24 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:31 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:38 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:45 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:52 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:71 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:77 data/org.freedesktop.Tracker.Miner.Files.gschema.xml:83
+msgid "This setting is deprecated"
+msgstr "Bu tənzimləmə köhnəlib"
+
+#: data/org.freedesktop.Tracker.FTS.gschema.xml:30
+msgid "Enable unaccent"
+msgstr "Diakritik işarələrin silinməsini aktivləşdir"
+
+#: data/org.freedesktop.Tracker.FTS.gschema.xml:36
+msgid "Ignore numbers"
+msgstr "Rəqəmləri nəzərə alma"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:23
+msgid "Initial sleep"
+msgstr "İlkin gözləmə"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:30
+msgid "Throttle"
+msgstr "Sürətin məhdudlaşdırılması"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:37
+msgid "Low disk space limit"
+msgstr "Az disk sahəsi həddi"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:44
+msgid "Crawling interval"
+msgstr "Tarama aralığı"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:51
+msgid "Removable devices’ data permanence threshold"
+msgstr "Çıxarıla bilən cihazların verilənlərinin saxlanma həddi"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:58
+msgid "Enable monitors"
+msgstr "İzləyiciləri aktivləşdir"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:59
+msgid "Set to false to completely disable any file monitoring"
+msgstr "Fayl izləməsini tamamilə deaktivləşdirmək üçün yanlış olaraq təyin et"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:64
+msgid "Index removable devices"
+msgstr "Çıxarıla bilən cihazları indekslə"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:65
+msgid "Set to true to enable indexing mounted directories for removable devices."
+msgstr "Çıxarıla bilən cihazların qoşulmuş kataloqlarının indekslənməsini aktivləşdirmək üçün doğru olaraq təyin et."
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:70
+msgid "Index optical discs"
+msgstr "Optik diskləri indekslə"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:76
+msgid "Index when running on battery"
+msgstr "Batareya ilə işləyərkən indekslə"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:82
+msgid "Perform initial indexing when running on battery"
+msgstr "İlkin indeksləməni batareya ilə işləyərkən apar"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:88
+msgid "Directories to index recursively"
+msgstr "Rekursiv indekslənəcək kataloqlar"
+
+#. Translators: Do NOT translate the directories names in capital. Those
+#. are keys used by Tracker.
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:91
+msgid "List of directories to index recursively, Special values include: ‘&DESKTOP’, ‘&DOCUMENTS’, ‘&DOWNLOAD’, ‘&MUSIC’, ‘&PICTURES’, ‘&PUBLIC_SHARE’, ‘&TEMPLATES’, ‘&VIDEOS’. See /etc/xdg/user-dirs.defaults and $HOME/.config/user-dirs.default"
+msgstr "Rekursiv indekslənəcək kataloqların siyahısı. Xüsusi dəyərlər: ‘&DESKTOP’, ‘&DOCUMENTS’, ‘&DOWNLOAD’, ‘&MUSIC’, ‘&PICTURES’, ‘&PUBLIC_SHARE’, ‘&TEMPLATES’, ‘&VIDEOS’. Bax: /etc/xdg/user-dirs.defaults və $HOME/.config/user-dirs.default"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:102
+msgid "Directories to index non-recursively"
+msgstr "Rekursiv olmadan indekslənəcək kataloqlar"
+
+#. Translators: Do NOT translate the directories names in capital. Those
+#. are keys used by Tracker.
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:105
+msgid "List of directories to index without inspecting subfolders, Special values include: ‘&DESKTOP’, ‘&DOCUMENTS’, ‘&DOWNLOAD’, ‘&MUSIC’, ‘&PICTURES’, ‘&PUBLIC_SHARE’, ‘&TEMPLATES’, ‘&VIDEOS’. See /etc/xdg/user-dirs.defaults and $HOME/.config/user-dirs.default"
+msgstr "Alt qovluqlarına baxılmadan indekslənəcək kataloqların siyahısı. Xüsusi dəyərlər: ‘&DESKTOP’, ‘&DOCUMENTS’, ‘&DOWNLOAD’, ‘&MUSIC’, ‘&PICTURES’, ‘&PUBLIC_SHARE’, ‘&TEMPLATES’, ‘&VIDEOS’. Bax: /etc/xdg/user-dirs.defaults və $HOME/.config/user-dirs.default"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:116
+msgid "Ignored files"
+msgstr "Nəzərə alınmayan fayllar"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:117
+msgid "List of file patterns to avoid"
+msgstr "Nəzərə alınmayacaq fayl şablonlarının siyahısı"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:122
+msgid "Ignored directories"
+msgstr "Nəzərə alınmayan kataloqlar"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:123
+msgid "List of directories to avoid"
+msgstr "Nəzərə alınmayacaq kataloqların siyahısı"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:128
+msgid "Ignored directories with content"
+msgstr "Tərkibinə görə nəzərə alınmayan kataloqlar"
+
+#: data/org.freedesktop.Tracker.Miner.Files.gschema.xml:129
+msgid "Avoid any directory containing a file blocklisted here"
+msgstr "Buradakı qadağan siyahısında olan faylın yerləşdiyi hər bir kataloqu nəzərə alma"
+
+#: src/cli/main.c:68
+msgid "Show help on subcommands"
+msgstr "Alt əmrlər üzrə köməyi göstər"
+
+#: src/cli/main.c:69
+msgid "Show metadata extractor output"
+msgstr "Metaməlumat çıxarıcısının çıxışını göstər"
+
+#: src/cli/main.c:70 src/cli/tracker-index.c:382
+msgid "List and change indexed folders"
+msgstr "İndekslənən qovluqları sadala və dəyiş"
+
+#: src/cli/main.c:71 src/cli/tracker-info.c:533
+msgid "Retrieve information available for files and resources"
+msgstr "Fayllar və resurslar üçün əlçatan məlumatı al"
+
+#: src/cli/main.c:72 src/cli/tracker-inhibit.c:98
+msgid "Inhibit indexing temporarily"
+msgstr "İndeksləməni müvəqqəti əngəllə"
+
+#: src/cli/main.c:73 src/cli/tracker-reset.c:202
+msgid "Erase the indexed data"
+msgstr "İndekslənmiş verilənləri sil"
+
+#: src/cli/main.c:74 src/cli/tracker-search.c:415
+msgid "Search for content"
+msgstr "Məzmunu axtar"
+
+#: src/cli/main.c:75 src/cli/tracker-status.c:722
+msgid "Provide status and statistics on the data indexed"
+msgstr "İndekslənmiş verilənlərin vəziyyətini və statistikasını göstər"
+
+#: src/cli/main.c:76 src/cli/tracker-tag.c:411
+msgid "Add, remove and list tags"
+msgstr "Etiketləri əlavə et, sil və sadala"
+
+#: src/cli/main.c:77
+msgid "Sandbox for a testing environment"
+msgstr "Sınaq mühiti üçün qum qutusu"
+
+#: src/cli/main.c:122
+msgid "Available localsearch commands are:"
+msgstr "Əlçatan localsearch əmrləri:"
+
+#: src/cli/main.c:141
+msgid "See “localsearch help <command>” to read about a specific subcommand."
+msgstr "Müəyyən alt əmr haqqında oxumaq üçün “localsearch help <command>” əmrinə baxın."
+
+#: src/cli/main.c:184
+#, c-format
+msgid "“%s” is not a localsearch command. See “localsearch --help”"
+msgstr "“%s” localsearch əmri deyil. Bax: “localsearch --help”"
+
+#: src/cli/tracker-cli-utils.c:194 src/cli/tracker-status.c:376
+msgid "Message"
+msgstr "Mesaj"
+
+#: src/cli/tracker-extract.c:44 src/cli/tracker-info.c:75 src/extractor/tracker-main.c:82
+msgid "Output results format: “turtle”, “trig” or “json-ld”"
+msgstr "Nəticələrin çıxış formatı: “turtle”, “trig” və ya “json-ld”"
+
+#: src/cli/tracker-extract.c:45 src/cli/tracker-info.c:76 src/extractor/tracker-main.c:83
+msgid "FORMAT"
+msgstr "FORMAT"
+
+#: src/cli/tracker-extract.c:47 src/cli/tracker-extract.c:48 src/cli/tracker-index.c:60 src/cli/tracker-index.c:61 src/cli/tracker-info.c:84 src/cli/tracker-info.c:85 src/cli/tracker-reset.c:52 src/extractor/tracker-main.c:76 src/extractor/tracker-main.c:91 src/indexer/tracker-application.c:62
+msgid "FILE"
+msgstr "FAYL"
+
+#: src/cli/tracker-extract.c:94
+msgid "Could not run tracker-extract: "
+msgstr "tracker-extract proqramını işə salmaq mümkün olmadı: "
+
+#: src/cli/tracker-extract.c:131
+msgid "Extract metadata from a file"
+msgstr "Fayldan metaməlumatları çıxar"
+
+#: src/cli/tracker-extract.c:138 src/cli/tracker-index.c:387 src/cli/tracker-info.c:540 src/cli/tracker-inhibit.c:113 src/cli/tracker-reset.c:207 src/cli/tracker-search.c:428 src/cli/tracker-status.c:727 src/cli/tracker-tag.c:416
+msgid "Unrecognized options"
+msgstr "Tanınmayan seçimlər"
+
+#: src/cli/tracker-index.c:51
+msgid "Adds FILE as an indexed location"
+msgstr "FILE faylını indekslənən yer kimi əlavə edir"
+
+#: src/cli/tracker-index.c:54
+msgid "Removes FILE from indexed locations"
+msgstr "FILE faylını indekslənən yerlərdən silir"
+
+#: src/cli/tracker-index.c:57
+msgid "Makes indexing recursive"
+msgstr "İndeksləməni rekursiv edir"
+
+#: src/cli/tracker-index.c:205
+#, c-format
+msgid "“%s” is not a directory"
+msgstr "“%s” kataloq deyil"
+
+#. TRANSLATORS: These are commandline options
+#: src/cli/tracker-index.c:281
+msgid "Either --add or --remove must be provided"
+msgstr "--add və ya --remove göstərilməlidir"
+
+#. TRANSLATORS: These are commandline options
+#: src/cli/tracker-index.c:285
+msgid "--add and --remove are mutually exclusive"
+msgstr "--add və --remove birlikdə işlədilə bilməz"
+
+#. TRANSLATORS: These are commandline options
+#: src/cli/tracker-index.c:295
+msgid "--recursive requires --add"
+msgstr "--recursive üçün --add tələb olunur"
+
+#: src/cli/tracker-index.c:353 src/cli/tracker-status.c:375
+msgid "Path"
+msgstr "Yol"
+
+#: src/cli/tracker-index.c:354
+msgid "Recursive"
+msgstr "Rekursiv"
+
+#: src/cli/tracker-index.c:396
+msgid "Please specify one or more locations to index."
+msgstr "İndekslənəcək bir və ya bir neçə yer göstərin."
+
+#: src/cli/tracker-info.c:67
+msgid "Show full namespaces (i.e. don’t use nie:title, use full URLs)"
+msgstr "Ad fəzalarını tam göstər (yəni nie:title əvəzinə tam URL-lərdən istifadə et)"
+
+#: src/cli/tracker-info.c:71
+msgid "Show plain text content if available for resources"
+msgstr "Resurslar üçün varsa, sadə mətn məzmununu göstər"
+
+#: src/cli/tracker-info.c:78
+msgid "Checks if FILE is eligible for being indexed"
+msgstr "FILE faylının indekslənməyə uyğun olub-olmadığını yoxlayır"
+
+#: src/cli/tracker-info.c:81 src/cli/tracker-search.c:189 src/cli/tracker-status.c:80
+msgid "Removable device mount point to query"
+msgstr "Sorğu ediləcək çıxarıla bilən cihazın qoşulma nöqtəsi"
+
+#: src/cli/tracker-info.c:357 src/cli/tracker-search.c:370 src/cli/tracker-status.c:158 src/cli/tracker-status.c:276
+msgid "Could not connect to LocalSearch"
+msgstr "LocalSearch-ə qoşulmaq mümkün olmadı"
+
+#: src/cli/tracker-info.c:405
+msgid "Unable to retrieve data for URI"
+msgstr "URI üçün verilənləri almaq olmur"
+
+#: src/cli/tracker-info.c:412
+msgid "No metadata available for that URI"
+msgstr "Həmin URI üçün metaməlumat yoxdur"
+
+#: src/cli/tracker-info.c:422 src/cli/tracker-info.c:499
+msgid "Could not get eligible status: "
+msgstr "Uyğunluq vəziyyətini almaq mümkün olmadı: "
+
+#: src/cli/tracker-info.c:451 src/extractor/tracker-main.c:189
+#, c-format
+msgid "Unsupported serialization format “%s”\n"
+msgstr "Dəstəklənməyən seriallaşdırma formatı: “%s”\n"
+
+#: src/cli/tracker-inhibit.c:39
+msgid "List inhibitions"
+msgstr "Əngəlləmələri sadala"
+
+#: src/cli/tracker-inhibit.c:45
+msgid "command"
+msgstr "əmr"
+
+#: src/cli/tracker-inhibit.c:46
+msgid "COMMAND"
+msgstr "ƏMR"
+
+#: src/cli/tracker-inhibit.c:65
+msgid "Application"
+msgstr "Tətbiq"
+
+#: src/cli/tracker-inhibit.c:66
+msgid "Reason"
+msgstr "Səbəb"
+
+#: src/cli/tracker-inhibit.c:136
+msgid "Indexing inhibited through command line"
+msgstr "İndeksləmə əmr sətrindən əngəllənib"
+
+#: src/cli/tracker-inhibit.c:160
+msgid "Failed to inhibit indexer"
+msgstr "İndeksləyicini əngəlləmək mümkün olmadı"
+
+#: src/cli/tracker-process.c:89
+msgid "Could not terminate indexer"
+msgstr "İndeksləyicini sonlandırmaq mümkün olmadı"
+
+#: src/cli/tracker-process.c:92
+msgid "Indexer process terminated"
+msgstr "İndeksləyici prosesi sonlandırıldı"
+
+#: src/cli/tracker-reset.c:48
+msgid "Remove filesystem indexer database"
+msgstr "Fayl sistemi indeksləyicisinin verilənlər bazasını sil"
+
+#: src/cli/tracker-reset.c:51
+msgid "Erase indexed information about a file, works recursively for directories"
+msgstr "Fayl haqqında indekslənmiş məlumatı sil, kataloqlarda rekursiv işləyir"
+
+#. Now, delete the element recursively
+#: src/cli/tracker-reset.c:95
+msgid "Deleting…"
+msgstr "Silinir…"
+
+#: src/cli/tracker-reset.c:111
+msgid "The indexed data for this file has been deleted and will be reindexed again."
+msgstr "Bu faylın indekslənmiş verilənləri silindi və fayl yenidən indekslənəcək."
+
+#: src/cli/tracker-reset.c:223
+msgid "The LocalSearch indexed data is about to be deleted, proceed? [y/N]"
+msgstr "LocalSearch-in indekslənmiş verilənləri silinmək üzrədir, davam edilsin? [y/N]"
+
+#. TRANSLATORS: this is our test for a [y|N] question in the command line.
+#. * A partial or full match will be considered an affirmative answer,
+#. * it is intentionally lowercase, so please keep it like this.
+#: src/cli/tracker-reset.c:231
+msgid "yes"
+msgstr "hə"
+
+#: src/cli/tracker-search.c:115
+msgid "Results"
+msgstr "Nəticələr"
+
+#: src/cli/tracker-search.c:116 src/cli/tracker-search.c:117 src/cli/tracker-search.c:119 src/cli/tracker-search.c:122 src/cli/tracker-search.c:123 src/cli/tracker-search.c:124
+msgid "Files"
+msgstr "Fayllar"
+
+#: src/cli/tracker-search.c:118
+msgid "Folders"
+msgstr "Qovluqlar"
+
+#: src/cli/tracker-search.c:120
+msgid "Albums"
+msgstr "Albomlar"
+
+#: src/cli/tracker-search.c:121
+msgid "Artists"
+msgstr "İfaçılar"
+
+#: src/cli/tracker-search.c:132
+msgid "Search for files"
+msgstr "Faylları axtar"
+
+#: src/cli/tracker-search.c:136
+msgid "Search for folders"
+msgstr "Qovluqları axtar"
+
+#: src/cli/tracker-search.c:140
+msgid "Search for audio files"
+msgstr "Səs fayllarını axtar"
+
+#: src/cli/tracker-search.c:144
+msgid "Search for music albums"
+msgstr "Musiqi albomlarını axtar"
+
+#: src/cli/tracker-search.c:148
+msgid "Search for music artists"
+msgstr "Musiqi ifaçılarını axtar"
+
+#: src/cli/tracker-search.c:152
+msgid "Search for image files"
+msgstr "Şəkil fayllarını axtar"
+
+#: src/cli/tracker-search.c:156
+msgid "Search for video files"
+msgstr "Video fayllarını axtar"
+
+#: src/cli/tracker-search.c:160
+msgid "Search for document files"
+msgstr "Sənəd fayllarını axtar"
+
+#: src/cli/tracker-search.c:164
+msgid "Search for software files"
+msgstr "Proqram fayllarını axtar"
+
+#: src/cli/tracker-search.c:173 src/cli/tracker-tag.c:87
+msgid "Limit the number of results shown"
+msgstr "Göstərilən nəticələrin sayını məhdudlaşdır"
+
+#: src/cli/tracker-search.c:177 src/cli/tracker-tag.c:91
+msgid "Offset the results"
+msgstr "Nəticələri sürüşdür"
+
+#: src/cli/tracker-search.c:181
+msgid "Show URNs for results"
+msgstr "Nəticələrin URN-lərini göstər"
+
+#: src/cli/tracker-search.c:185
+msgid "Return all non-existing matches too (i.e. include unmounted volumes)"
+msgstr "Mövcud olmayan bütün uyğunluqları da qaytar (yəni ayrılmış disk bölmələrini də daxil et)"
+
+#: src/cli/tracker-search.c:193
+msgid "Show help options"
+msgstr "Kömək seçimlərini göstər"
+
+#: src/cli/tracker-search.c:200 src/cli/tracker-status.c:85
+msgid "search terms"
+msgstr "axtarış terminləri"
+
+#: src/cli/tracker-search.c:201
+msgid "TERMS"
+msgstr "TERMİNLƏR"
+
+#: src/cli/tracker-status.c:68
+msgid "Follow status changes as they happen"
+msgstr "Vəziyyət dəyişikliklərini baş verdikcə izlə"
+
+#: src/cli/tracker-status.c:72
+msgid "Show statistics for current index / data set"
+msgstr "Cari indeks / verilənlər dəsti üçün statistikanı göstər"
+
+#: src/cli/tracker-status.c:76
+msgid "Watch changes to the database in real time (e.g. resources or files being added)"
+msgstr "Verilənlər bazasındakı dəyişiklikləri real vaxtda izlə (məs. əlavə edilən resurslar və ya fayllar)"
+
+#: src/cli/tracker-status.c:86
+msgid "EXPRESSION"
+msgstr "İFADƏ"
+
+#: src/cli/tracker-status.c:172 src/cli/tracker-status.c:295 src/cli/tracker-status.c:317
+msgid "Could not get LocalSearch statistics"
+msgstr "LocalSearch statistikasını almaq mümkün olmadı"
+
+#: src/cli/tracker-status.c:429
+#, c-format
+msgid "Currently indexed"
+msgstr "Hazırda indekslənib"
+
+#: src/cli/tracker-status.c:432 src/cli/tracker-tag.c:179
+#, c-format
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d fayl"
+msgstr[1] "%d fayl"
+
+#: src/cli/tracker-status.c:438
+#, c-format
+msgid "%d folder"
+msgid_plural "%d folders"
+msgstr[0] "%d qovluq"
+msgstr[1] "%d qovluq"
+
+#: src/cli/tracker-status.c:452
+msgid "Remaining space on database partition"
+msgstr "Verilənlər bazasının bölməsində qalan yer"
+
+#: src/cli/tracker-status.c:462 src/cli/tracker-status.c:614
+msgid "Indexer is paused"
+msgstr "İndeksləyici fasilədədir"
+
+#: src/cli/tracker-status.c:463
+msgid "Data is still being indexed"
+msgstr "Verilənlər hələ indekslənir"
+
+#: src/cli/tracker-status.c:465
+msgid "Indexer is idle"
+msgstr "İndeksləyici boşdadır"
+
+#: src/cli/tracker-status.c:472
+#, c-format
+msgid "%d recorded failure"
+msgid_plural "%d recorded failures"
+msgstr[0] "%d qeydə alınmış uğursuzluq"
+msgstr[1] "%d qeydə alınmış uğursuzluq"
+
+#: src/cli/tracker-status.c:502
+msgid "No reports found"
+msgstr "Hesabat tapılmadı"
+
+#: src/cli/tracker-status.c:679
+msgid "Could not get SPARQL connection"
+msgstr "SPARQL bağlantısını almaq mümkün olmadı"
+
+#: src/cli/tracker-status.c:688
+msgid "Now listening to database updates"
+msgstr "Verilənlər bazasının yeniləmələri izlənilir"
+
+#: src/cli/tracker-status.c:689
+msgid "Press Ctrl+C to stop"
+msgstr "Dayandırmaq üçün Ctrl+C basın"
+
+#: src/cli/tracker-tag.c:67
+msgid "List all tags"
+msgstr "Bütün etiketləri sadala"
+
+#: src/cli/tracker-tag.c:71
+msgid "Show files associated with each tag (this is only used with --list)"
+msgstr "Hər etiketə bağlı faylları göstər (yalnız --list ilə işlədilir)"
+
+#: src/cli/tracker-tag.c:75
+msgid "Add a tag (if FILEs are omitted, TAG is not associated with any files)"
+msgstr "Etiket əlavə et (FILE göstərilməsə, TAG heç bir fayla bağlanmır)"
+
+#: src/cli/tracker-tag.c:76 src/cli/tracker-tag.c:80
+msgid "TAG"
+msgstr "ETİKET"
+
+#: src/cli/tracker-tag.c:79
+msgid "Delete a tag (if FILEs are omitted, TAG is removed for all files)"
+msgstr "Etiketi sil (FILE göstərilməsə, TAG bütün fayllardan silinir)"
+
+#: src/cli/tracker-tag.c:83
+msgid "Description for a tag (this is only used with --add)"
+msgstr "Etiketin təsviri (yalnız --add ilə işlədilir)"
+
+#: src/cli/tracker-tag.c:84
+msgid "STRING"
+msgstr "SƏTİR"
+
+#: src/cli/tracker-tag.c:96
+msgid "FILE…"
+msgstr "FAYL…"
+
+#: src/cli/tracker-tag.c:119
+msgid "Could not get files related to tag"
+msgstr "Etiketə aid faylları almaq mümkün olmadı"
+
+#: src/cli/tracker-tag.c:150 src/cli/tracker-tag.c:334
+msgid "Could not get all tags"
+msgstr "Bütün etiketləri almaq mümkün olmadı"
+
+#: src/cli/tracker-tag.c:155
+msgid "Tags (shown by name)"
+msgstr "Etiketlər (ada görə göstərilir)"
+
+#: src/cli/tracker-tag.c:216
+msgid "Could not add tag"
+msgstr "Etiketi əlavə etmək mümkün olmadı"
+
+#: src/cli/tracker-tag.c:221
+msgid "Tag was added successfully"
+msgstr "Etiket uğurla əlavə edildi"
+
+#: src/cli/tracker-tag.c:247
+msgid "Could not add tag to files"
+msgstr "Etiketi fayllara əlavə etmək mümkün olmadı"
+
+#: src/cli/tracker-tag.c:252
+msgid "Tagged"
+msgstr "Etiketlənib"
+
+#: src/cli/tracker-tag.c:277 src/cli/tracker-tag.c:305
+msgid "Could not remove tag"
+msgstr "Etiketi silmək mümkün olmadı"
+
+#: src/cli/tracker-tag.c:282 src/cli/tracker-tag.c:310
+msgid "Tag was removed successfully"
+msgstr "Etiket uğurla silindi"
+
+#: src/cli/tracker-tag.c:357
+msgid "Could not establish a connection to LocalSearch"
+msgstr "LocalSearch ilə bağlantı qurmaq mümkün olmadı"
+
+#: src/cli/tracker-tag.c:421
+msgid "The --list option is required for --show-files"
+msgstr "--show-files üçün --list seçimi tələb olunur"
+
+#: src/cli/tracker-tag.c:423
+msgid "Add and delete actions can not be used together"
+msgstr "Əlavə etmə və silmə gedişatları birlikdə işlədilə bilməz"
+
+#: src/cli/tracker-tag.c:425
+msgid "The --description option can only be used with --add"
+msgstr "--description seçimi yalnız --add ilə işlədilə bilər"
+
+#: src/common/tracker-utils.c:101 src/common/tracker-utils.c:152
+msgid "less than one second"
+msgstr "bir saniyədən az"
+
+#. Translators: this is %d days
+#: src/common/tracker-utils.c:116
+#, c-format
+msgid " %dd"
+msgstr " %dg"
+
+#. Translators: this is %2.2d hours
+#: src/common/tracker-utils.c:120
+#, c-format
+msgid " %2.2dh"
+msgstr " %2.2ds"
+
+#. Translators: this is %2.2d minutes
+#: src/common/tracker-utils.c:124
+#, c-format
+msgid " %2.2dm"
+msgstr " %2.2ddəq"
+
+#. Translators: this is %2.2d seconds
+#: src/common/tracker-utils.c:128
+#, c-format
+msgid " %2.2ds"
+msgstr " %2.2dsan"
+
+#: src/common/tracker-utils.c:132
+#, c-format
+msgid " %d day"
+msgid_plural " %d days"
+msgstr[0] " %d gün"
+msgstr[1] " %d gün"
+
+#: src/common/tracker-utils.c:136
+#, c-format
+msgid " %2.2d hour"
+msgid_plural " %2.2d hours"
+msgstr[0] " %2.2d saat"
+msgstr[1] " %2.2d saat"
+
+#: src/common/tracker-utils.c:140
+#, c-format
+msgid " %2.2d minute"
+msgid_plural " %2.2d minutes"
+msgstr[0] " %2.2d dəqiqə"
+msgstr[1] " %2.2d dəqiqə"
+
+#: src/common/tracker-utils.c:144
+#, c-format
+msgid " %2.2d second"
+msgid_plural " %2.2d seconds"
+msgstr[0] " %2.2d saniyə"
+msgstr[1] " %2.2d saniyə"
+
+#: src/control/tracker-main.c:61 src/extractor/tracker-main.c:94 src/indexer/tracker-application.c:69 src/writeback/tracker-main.c:50
+msgid "Displays version information"
+msgstr "Versiya məlumatını göstərir"
+
+#. Translators: this messagge will apper immediately after the
+#. * usage string - Usage: COMMAND <THIS_MESSAGE>
+#: src/control/tracker-main.c:136 src/indexer/tracker-endpoint-helper.c:77
+msgid "— start the tracker index proxy"
+msgstr "— tracker indeks proksisini başlat"
+
+#: src/extractor/tracker-main.c:75
+msgid "File to extract metadata for"
+msgstr "Metaməlumatları çıxarılacaq fayl"
+
+#: src/extractor/tracker-main.c:79
+msgid "MIME type for file (if not provided, this will be guessed)"
+msgstr "Faylın MIME növü (göstərilməsə, təxmin ediləcək)"
+
+#: src/extractor/tracker-main.c:80
+msgid "MIME"
+msgstr "MIME"
+
+#: src/extractor/tracker-main.c:86 src/indexer/tracker-endpoint-helper.c:40
+msgid "Socket file descriptor for peer-to-peer communication"
+msgstr "Birbaşa əlaqə üçün soket fayl deskriptoru"
+
+#: src/extractor/tracker-main.c:87 src/indexer/tracker-endpoint-helper.c:41
+msgid "FD"
+msgstr "FD"
+
+#: src/extractor/tracker-main.c:90
+msgid "Filesystem root of the extracted data"
+msgstr "Çıxarılmış verilənlərin fayl sistemi kökü"
+
+#: src/extractor/tracker-main.c:262
+msgid "No metadata or extractor modules found to handle this file"
+msgstr "Bu faylı emal edəcək metaməlumat və ya çıxarıcı modulu tapılmadı"
+
+#: src/extractor/tracker-main.c:270
+msgid "Metadata extraction failed"
+msgstr "Metaməlumatların çıxarılması uğursuz oldu"
+
+#. Translators: this message will appear immediately after the
+#. usage string - Usage: COMMAND [OPTION]... <THIS_MESSAGE>
+#: src/extractor/tracker-main.c:333
+msgid "— Extract file meta data"
+msgstr "— Faylın metaməlumatlarını çıxar"
+
+#: src/extractor/tracker-main.c:347
+msgid "Filename and mime type must be provided together"
+msgstr "Fayl adı və MIME növü birlikdə göstərilməlidir"
+
+#: src/indexer/tracker-application.c:57
+msgid "Runs until all configured locations are indexed and then exits"
+msgstr "Tənzimlənmiş bütün yerlər indekslənənədək işləyir, sonra çıxır"
+
+#: src/indexer/tracker-application.c:61
+msgid "Checks if FILE is eligible for being mined based on configuration"
+msgstr "FILE faylının tənzimləmələrə əsasən yığılmağa uyğun olub-olmadığını yoxlayır"
+
+#: src/indexer/tracker-application.c:65
+msgid "Avoids changes in the filesystem"
+msgstr "Fayl sistemində dəyişiklik etmir"
+
+#: src/indexer/tracker-application.c:1270
+#, c-format
+msgid "Data object “%s” currently exists"
+msgstr "“%s” verilən obyekti hazırda mövcuddur"
+
+#: src/indexer/tracker-application.c:1271
+#, c-format
+msgid "Data object “%s” currently does not exist"
+msgstr "“%s” verilən obyekti hazırda mövcud deyil"
+
+#: src/indexer/tracker-application.c:1297
+#, c-format
+msgid "Parent directory “%s” is NOT eligible to be indexed (based on filters)"
+msgstr "“%s” ana kataloqu indekslənməyə uyğun DEYİL (süzgəclərə əsasən)"
+
+#: src/indexer/tracker-application.c:1303
+#, c-format
+msgid "Parent directory “%s” is NOT eligible to be indexed (hidden file)"
+msgstr "“%s” ana kataloqu indekslənməyə uyğun DEYİL (gizli fayl)"
+
+#: src/indexer/tracker-application.c:1309
+#, c-format
+msgid "Parent directory “%s” is NOT eligible to be indexed (based on content filters)"
+msgstr "“%s” ana kataloqu indekslənməyə uyğun DEYİL (məzmun süzgəclərinə əsasən)"
+
+#: src/indexer/tracker-application.c:1324
+msgid "Directory is NOT eligible to be indexed (based on filters)"
+msgstr "Kataloq indekslənməyə uyğun DEYİL (süzgəclərə əsasən)"
+
+#: src/indexer/tracker-application.c:1328
+msgid "File is NOT eligible to be indexed (based on filters)"
+msgstr "Fayl indekslənməyə uyğun DEYİL (süzgəclərə əsasən)"
+
+#: src/indexer/tracker-application.c:1331
+msgid "File is NOT eligible to be indexed (hidden file)"
+msgstr "Fayl indekslənməyə uyğun DEYİL (gizli fayl)"
+
+#: src/indexer/tracker-application.c:1333
+msgid "File is NOT eligible to be indexed (not an indexed folder)"
+msgstr "Fayl indekslənməyə uyğun DEYİL (indekslənən qovluq deyil)"
+
+#: src/indexer/tracker-application.c:1341
+msgid "Directory is eligible to be indexed"
+msgstr "Kataloq indekslənməyə uyğundur"
+
+#: src/indexer/tracker-application.c:1342
+msgid "File is eligible to be indexed"
+msgstr "Fayl indekslənməyə uyğundur"
+
+#: src/indexer/tracker-endpoint-helper.c:36
+msgid "Database location"
+msgstr "Verilənlər bazasının yeri"
+
+#: src/indexer/tracker-endpoint-helper.c:37
+msgid "DIR"
+msgstr "KATALOQ"
+
+#: src/writeback/tracker-main.c:54
+msgid "Logging, 0 = errors only, 1 = minimal, 2 = detailed and 3 = debug (default=0)"
+msgstr "Jurnal, 0 = yalnız xətalar, 1 = minimal, 2 = təfərrüatlı və 3 = sazlama (standart=0)"
+
+#: src/writeback/tracker-main.c:61
+msgid "Disable shutting down after 30 seconds of inactivity"
+msgstr "30 saniyəlik fəaliyyətsizlikdən sonra sönməni deaktivləşdir"
+
+#. Translators: this message will appear immediately after the
+#. * usage string - Usage: COMMAND <THIS_MESSAGE>
+#: src/writeback/tracker-main.c:93
+msgid "— start the tracker writeback service"
+msgstr "— tracker geri yazma xidmətini başlat"
